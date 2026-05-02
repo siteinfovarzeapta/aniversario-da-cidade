@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>61 anos de Várzea Paulista</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+header {
+    background: linear-gradient(90deg, #ff6600, #ff9900);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #222;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff9900;
+}
+
+.banner {
+    background-image: url('https://source.unsplash.com/1600x400/?city,festival');
+    background-size: cover;
+    background-position: center;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    text-shadow: 2px 2px 6px black;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #ff6600;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* GALERIA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media(max-width:600px){
+    .banner{
+        font-size:20px;
+        text-align:center;
+        padding:10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎉 61 anos de Várzea Paulista 🎉</h1>
+    <p>Celebrando história, cultura e tradição</p>
+</header>
+
+<nav>
+    <a href="#programacao">Programação</a>
+    <a href="#historia">História</a>
+    <a href="#cultura">Cultura</a>
+    <a href="#tradicoes">Tradições</a>
+    <a href="#galeria">Galeria</a>
+</nav>
+
+<div class="banner">
+    Uma cidade que cresce com sua gente ❤️
+</div>
+
+<div class="container">
+
+<div class="card" id="programacao">
+<h2>📅 Programação</h2>
+<ul>
+<li>🎤 Shows musicais</li>
+<li>🎭 Apresentações culturais</li>
+<li>🎨 Feira de artesanato</li>
+<li>🍔 Praça de alimentação</li>
+</ul>
+</div>
+
+<div class="card" id="historia">
+<h2>🏛️ História</h2>
+<p>
+Várzea Paulista teve origem no desenvolvimento das ferrovias e no crescimento urbano da região de Jundiaí.
+Inicialmente composta por áreas rurais, a cidade cresceu com a chegada de trabalhadores e famílias em busca de melhores condições de vida.
+</p>
+<p>
+Em 1965, conquistou sua emancipação, passando a se desenvolver de forma independente. Desde então, a cidade tem evoluído economicamente e socialmente,
+mantendo características de acolhimento e comunidade.
+</p>
+</div>
+
+<div class="card" id="cultura">
+<h2>🎭 Cultura</h2>
+<p>
+A cultura da cidade é marcada pela valorização de artistas locais, eventos comunitários e incentivo às artes.
+A música, a dança e o teatro fazem parte da identidade cultural da população.
+</p>
+</div>
+
+<div class="card" id="tradicoes">
+<h2>🎉 Tradições</h2>
+<ul>
+<li>🎈 Festa de aniversário da cidade</li>
+<li>⛪ Festas religiosas</li>
+<li>🎶 Eventos musicais</li>
+<li>🍲 Gastronomia local</li>
+</ul>
+</div>
+
+<div class="card" id="galeria">
+<h2>📸 Galeria de Fotos Reais</h2>
+<p>Imagens representando a cidade e seus eventos culturais.</p>
+
+<div class="galeria">
+<img src="https://source.unsplash.com/600x400/?varzea-paulista" alt="Várzea Paulista">
+<img src="https://source.unsplash.com/600x400/?city,brazil" alt="Cidade Brasil">
+<img src="https://source.unsplash.com/600x400/?festival,brazil" alt="Evento cultural">
+<img src="https://source.unsplash.com/600x400/?concert,brazil" alt="Show">
+<img src="https://source.unsplash.com/600x400/?public-square,brazil" alt="Praça">
+<img src="https://source.unsplash.com/600x400/?urban,brazil" alt="Área urbana">
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 - Várzea Paulista</p>
+</footer>
+
+</body>
+</html>
